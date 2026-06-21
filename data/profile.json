@@ -1,0 +1,23 @@
+{
+    "name": "Ravi Teja",
+    "email": "ravitejak931@gmail.com",
+    "phone": "9110514024",
+    "experience": "4",
+    "notice_period": "30 days",
+    "current_ctc": "7.5",
+    "expected_ctc": "13",
+    "location": "Bangalore",
+    "skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Jenkins",
+        "Linux",
+        "Ansible",
+        "Python",
+        "Git",
+        "CI/CD",
+        "vpc"
+    ]
+}
